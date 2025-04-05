@@ -1,0 +1,1 @@
+Lastest version of the bot: `0.1b (29.03.25)`
