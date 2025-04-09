@@ -34,5 +34,7 @@ You can sell your fish to get money for upgrading rods, buying baits etc using `
 ### • Bait
 `/equip <name>`
 
+### Shopkeepers
+
 ### • View your current equipment
 `/equipment`
