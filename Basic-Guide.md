@@ -3,8 +3,6 @@ This '''Basic Guide''' will introduce you the basics about bot commands, items a
 
 It includes '''only''' superficial informaton about everything. For more info check specific page related to thing you want to know about!
 
-***
-
 ## Starting 
 ### • Fishing
 Use <code>/fish</code> to cast your rod and begin to catch fish. Fishing time takes 30 minutes and at the end of this time you will catch different amount of fish. Usually its 3, but number values between 1 and 5. Sometimes along with the fish you also can catch '''treasure''', it goes as bonus so it does not decrease amount of fish you catch.
@@ -30,4 +28,11 @@ You can sell your fish to get money for upgrading rods, buying baits etc using `
 
 ![sell-speciic](https://github.com/user-attachments/assets/5032b4e6-1302-4da7-a27d-b3eada36c98e)
 
-### • 
+### • Upgrading your Fishing Rod
+`/equip <name>`
+
+### • Bait
+`/equip <name>`
+
+### • View your current equipment
+`/equipment`
