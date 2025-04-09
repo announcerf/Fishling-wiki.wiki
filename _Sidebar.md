@@ -1,5 +1,7 @@
 # Navigation
 
+***
+
 ## Introduction
 * [[Home]]
 * [[Basic Guide]]
@@ -10,6 +12,7 @@
 ## Items
 * [[Fish]]
 * [[Treasure]]
+* [[Rarity]]
 * [[Fishing Rods]]
 * [[Baits]]
 * [[Charms]]
