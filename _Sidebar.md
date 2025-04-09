@@ -1,13 +1,15 @@
-# Introduction
+# Navigation
+
+## Introduction
 * [[Home]]
 * [[Basic Guide]]
 
-# Mechanics
+## Mechanics
 * [[Fishing]]
 * [[Shopkeepers]]
 * [[Locations]]
 
-# Items
+## Items
 * [[Fish]]
 * [[Treasure]]
 * [[Fishing Rods]]
