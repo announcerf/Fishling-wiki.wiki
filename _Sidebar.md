@@ -1,3 +1,3 @@
-## Introduction
-* [[Home]]
-* [[Basic Guide]]
+# Introduction
+- [[Home]]
+- [[Basic Guide]]
