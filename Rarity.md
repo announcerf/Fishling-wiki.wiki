@@ -16,13 +16,13 @@ Rarity is a mechanic that determine how rare the item is. There is **6** levels 
 
 ## Chances of dropping 
 
-| Rarity        | Chance of dropping |
-|     -         |          -         |
-| Common        | 70%                |
-| Rare          | 15%                |
-| Enchanted     | 8%                 |
-| Mythic        | 3%                 |
-| Legendary     | 1%                 |
-| Clear         | 0.3%               | 
+| Rarity        | Chance |
+|     -         |    -   |
+| Common        | 70%    |
+| Rare          | 15%    |
+| Enchanted     | 8      |
+| Mythic        | 3      |
+| Legendary     | 1%     |
+| Clear         | 0.3%   | 
 
 
