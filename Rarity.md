@@ -1,5 +1,5 @@
 > [!WARNING]
-> This artice is incomplete. It lacks of information an contain only superficial information.
+> This artice is incomplete. It lacks of information and contain only superficial information.
 
 ## Information
 Rarity is a mechanic that determine how rare the item is. There is **6** levels of rarity: **Common, Rare, Enchanted, Mythic, Legendary** and **Clear**. Only Fish have different rarity, Treasures have only one level of rarity.
