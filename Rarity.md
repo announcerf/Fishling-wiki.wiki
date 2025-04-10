@@ -1,11 +1,9 @@
 
-| First Header  | Second Header |
+| Rarities      | Chance of dropping |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
-Common
-Rare
-Enchanted
-Mythic
-Legendary
-Clear
+| Common        | 70%
+| Rare          | 15%
+| Enchanted     | 8% 
+| Mythic        | 3%
+| Legendary     | 1%
+| Clear         | 0.3%
