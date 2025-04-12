@@ -1,3 +1,3 @@
-| Name | Rarity | Price | Notes|
-| -    |      - |     - |    - | 
-| Carrasius | Common| 35 |              |
+| Name | Rarity | Location | Price | Notes |
+| -    |      - |     -    |     - |     - | 
+| Carrasius | Common | Any | 35    |       |
