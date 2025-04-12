@@ -13,9 +13,19 @@ Common Rare Enchanted Mythic Legendary Clear
 | Chub | Common |  |  |  |
 | Cod | Common |  |  |  |
 | Walleye | Common |  |  |  |
+| Herring | Common |  |  |  |
+| Red Snapper | Common |  |  |  |
+| Roach | Common |  |  |  |
+| Bullhead | Common |  |  |  |
+| Bass | Common |  |  |  |
+| Minnow | Common |  |  |  |
+| Gudgeon | Common |  |  |  |
 | Catfish | Rare |  |  |  | <!-- Rare -->
 | Salmon | Rare |  |  |  |
 | Pike | Rare |  |  |  |
+| Halibut | Rare |  |  |  |
+| Sturgeon | Rare |  |  |  |
+| Goby | Rare |  |  |  |
 | | Rare |  |  |  |
 | | Rare |  |  |  |
 | | Rare |  |  |  |
