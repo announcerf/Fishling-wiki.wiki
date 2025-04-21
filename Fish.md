@@ -30,4 +30,23 @@ Common Rare Enchanted Mythic Legendary Clear
 | | Rare |  |  |  |
 | | Rare |  |  |  |
 | | Rare |  |  |  |
-
+| | Enchanted |  |  |  |
+| | Enchanted |  |  |  |
+| | Enchanted |  |  |  |
+| | Enchanted |  |  |  |
+| | Enchanted |  |  |  |
+| | Enchanted |  |  |  |
+| | Enchanted |  |  |  |
+| | Mythic |  |  |  |
+| | Mythic |  |  |  |
+| | Mythic |  |  |  |
+| | Mythic |  |  |  |
+| | Mythic |  |  |  |
+| | Legendary |  |  |  |
+| | Legendary |  |  |  |
+| | Legendary |  |  |  |
+| | Legendary |  |  |  |
+| | Legendary |  |  |  |
+| | Clear |  |  |  |
+| | Clear |  |  |  |
+| | Clear |  |  |  |
