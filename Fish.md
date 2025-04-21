@@ -26,27 +26,20 @@ Common Rare Enchanted Mythic Legendary Clear
 | Halibut | Rare |  |  |  |
 | Sturgeon | Rare |  |  |  |
 | Goby | Rare |  |  |  |
-| | Rare |  |  |  |
-| | Rare |  |  |  |
-| | Rare |  |  |  |
-| | Rare |  |  |  |
-| | Enchanted |  |  |  |
-| | Enchanted |  |  |  |
-| | Enchanted |  |  |  |
-| | Enchanted |  |  |  |
-| | Enchanted |  |  |  |
-| | Enchanted |  |  |  |
-| | Enchanted |  |  |  |
-| | Mythic |  |  |  |
-| | Mythic |  |  |  |
-| | Mythic |  |  |  |
-| | Mythic |  |  |  |
-| | Mythic |  |  |  |
-| | Legendary |  |  |  |
-| | Legendary |  |  |  |
-| | Legendary |  |  |  |
-| | Legendary |  |  |  |
-| | Legendary |  |  |  |
-| | Clear |  |  |  |
-| | Clear |  |  |  |
-| | Clear |  |  |  |
+| Koi | Rare |  |  |  |
+| Eel | Rare |  |  |  |
+| Nemo | Rare |  |  |  |
+| Octopus | Enchanted |  |  |  | <!-- Encha -->
+| Angelfish | Enchanted |  |  |  |
+| Mrigal Carp | Enchanted |  |  |  |
+| Black Sturgeon | Enchanted |  |  |  |
+| Cavefish | Enchanted |  |  |  |
+| Blue Marlin| Enchanted |  |  |  |
+| Prismfish | Mythic |  |  |  |
+| Pygmy Moonfish | Mythic |  |  |  |
+| Sea Raven | Mythic |  |  |  |
+| Angler | Legendary |  |  |  |
+| Zebra Pleco | Legendary |  |  |  |
+| Armoured Scarlet Red Pearl Carp| Legendary |  |  |  |
+| Pink Axolotl | Clear |  |  |  |
+| Clear Carassius | Clear |  |  |  |
