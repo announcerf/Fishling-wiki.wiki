@@ -20,6 +20,9 @@ Common Rare Enchanted Mythic Legendary Clear
 | Bass | Common |            | 30 |  |
 | Minnow | Common |          | 30 |  |
 | Gudgeon | Common |         | 35 |  |
+
+
+| Name | Rarity | Location   | Price | Notes |
 | Catfish | Rare |           | 55 |  | <!-- Rare\ 40-60 -->
 | Salmon | Rare |            | 45 |  |
 | Pike | Rare |              | 50 |  |
@@ -29,17 +32,29 @@ Common Rare Enchanted Mythic Legendary Clear
 | Koi | Rare |               | 45 |  |
 | Eel | Rare |               | 60 |  |
 | Nemo | Rare |              | 40 |  |
+
+
+| Name | Rarity | Location   | Price | Notes |
 | Octopus | Enchanted |      | 90 |  | <!-- Encha \ 75-100 -->
 | Angelfish | Enchanted |    | 80 |  |
 | Mrigal Carp | Enchanted |  | 85 |  |
 |Black Sturgeon|Enchanted |  | 100 |  |
 | Cavefish | Enchanted |     | 75 |  |
 | Blue Marlin| Enchanted |   | 80 |  |
+
+
+| Name | Rarity | Location   | Price | Notes |
 | Prismfish | Mythic |       | 120 |  | <!-- Mythic \ 110-140 -->
 | Pygmy Moonfish | Mythic |  | 110 |  |
 | Sea Raven | Mythic |       | 135 |  |
+
+
+| Name | Rarity | Location   | Price | Notes |
 | Angler | Legendary |       | 165 |  | <!-- Legendary \ 150-200 -->
 | Zebra Pleco | Legendary |  | 170 |  |
 | Scarlet Red Armoured Pearl Carp| Legendary | | 190 |  |
+
+
+| Name | Rarity | Location   | Price | Notes |
 | Pink Axolotl | Clear |     | 255 |  | <!-- Clear \ 250-400 -->
 | Clear Carassius | Clear |  | 300 |  |
