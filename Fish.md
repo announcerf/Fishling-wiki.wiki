@@ -40,6 +40,6 @@ Common Rare Enchanted Mythic Legendary Clear
 | Sea Raven | Mythic |       | 135 |  |
 | Angler | Legendary |       | 165 |  | <!-- Legendary \ 150-200 -->
 | Zebra Pleco | Legendary |  | 170 |  |
-| Armoured Scarlet Red Pearl Carp| Legendary | 190 |  |  |
+| Scarlet Red Armoured Pearl Carp| Legendary | | 190 |  |
 | Pink Axolotl | Clear |     | 255 |  | <!-- Clear \ 250-400 -->
 | Clear Carassius | Clear |  | 300 |  |
