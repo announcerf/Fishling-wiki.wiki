@@ -1,7 +1,5 @@
 # Navigation
 
-***
-
 ## Introduction
 * [[Home]]
 * [[Basic Guide]]
