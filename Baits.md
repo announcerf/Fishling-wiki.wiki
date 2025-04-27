@@ -5,8 +5,8 @@
 Список наживок:
 | Icon | Name | Duration | Effect | Price |
 |------|------|----------|--------|-------|
-|🟣    | Common Bait | Amount of fish you catch increased by 1 |
-|🔴    | Compressed Insects | 
-|🟡    | Light Boilie |
-|🟢    | Groundbait |
-|⚪    | Clear Lure | Increases chance to catch rare fish (+25% to Encanted, +15% to Mythic, +10% to Legendary and +5% to Clear)
+|🟣| Common Bait |  | Chance to catch more fish increased by 30% | ?
+|🔴| Compressed Insects |  | Spawn of uncommon fish increased by 30% | ?
+|🟡| Light Boilie |  | Chance to catch more fish increased by 20% and spawn of uncommon fish increased by 10% | ?
+|🟢| Groundbait |  | Amount of fish you catch increased by 1 and chance to spawn of uncommon fish decreased by 30% | ? 
+|⚪| Clear Lure |  | Chance to catch uncommon fish increased by 75% and chance to catch more fish decreased by 30% | ?
