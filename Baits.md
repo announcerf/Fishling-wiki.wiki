@@ -1,8 +1,9 @@
-Наживка - це спеціальний розхідний предмет який збільшує кількість риби яку можливо зловити за одну ітерацію команди `/fish`.
+**Bait** is a special consumable item that increases the amount of fish you can catch in one iteration of the `/fish` command.
 
-Наживки мають різний термін дії та еффекти, але всі вони націлені лише на кількість та якість виловлюваної риби. Лише одна наживка може бути екіпірована в один час. Різну наживку можна придбати в магазині '/shop'.
+Baits have different durations and effects, but all of them are focused solely on improving the quantity and quality of the fish you catch. Only one bait can be equipped at a time. Different baits can be purchased in the `/shop`.
 
-Список наживок:
+**List of baits:**
+
 | Icon | Name | Duration | Effect | Price |
 |------|------|----------|--------|-------|
 |🟣| Common Bait |  | Chance to catch more fish increased by 30% | ?
