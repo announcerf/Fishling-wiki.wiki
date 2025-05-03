@@ -1,4 +1,4 @@
-Charms - це предмет який може бути екіпірований. Чарми дають незначні але постійні ефекти які діють поки чарм екіпірований.
+**Charms** - special items that give small permanent buff to different stats when equiped. Charms can be bought from Shopkeeper for different price. Just like Fishing Rod and Bait, only one Charm can be equipped at the time.
 
 | Icon | Name | Effect | Price |
 |------|------|--------|-------|
