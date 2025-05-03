@@ -2,7 +2,9 @@ Stats is a values mechanic that are influenced by equippable items. Each stat af
 
 
 ## **Quantity** 
-Chance to catch additional fish during a single cast.
+Quantity - is a chance to catch additional fish during a single cast.
+In descriptons of items it looks like:
+> Chance to catch more fish increased/decreased by ##%
 
 ## **Quality** 
 Chance to encounter rare or higher rarity fish.
