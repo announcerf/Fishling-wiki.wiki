@@ -12,7 +12,10 @@ If your **Quality** is `+50%`, the rarity chances will be adjusted as follows:
 The formula: 
 
 NON COMMON RARITY: `base-chance * (quantity + 100)/100 = adjusted-chance`
+
 COMMON RARITY ONLY: `common-base-chance - ((common-base-chance + rare-adjusted-chance + ... + clear-adjusted-chance) - 100) = common-adjusted-chance`
+
+
 | Rarity    | Base Chance | Adjusted Chance |
 |-----------|-------------|-----------------|
 | Common    | 70.0%       | 59.05%          |
