@@ -38,6 +38,3 @@ If your **Speed Bonus** is `+50%`, the waiting time will be adjusted as follows:
 | Base Time | Adjusted Time |
 |-------------|-----------------|
 |1800s. (30min.)|900s. (15min.)|
-
-
-Only one item per category (Charm, Bait, Rod) can be active at a time. Choosing the right combination allows you to optimize your fishing style for speed, rarity, or volume.
