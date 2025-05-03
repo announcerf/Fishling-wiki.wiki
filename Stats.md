@@ -1,11 +1,21 @@
-Stats is a values mechanic that are influenced by equippable items. Each stat affects a specific part of the fishing process.
-
+**Stats** is a mechanic that are influenced by equippable items. Each stat affects a specific part of the fishing process and most of the values described in precents.
 
 ## **Quantity** 
 **Quantity** - is a chance to catch additional fish during a single cast. If the value is 100% then you guaranteed to receive 1 fish per cast, if 200% then 2 fishes etc. In descriptons of items this stat described like: _Chance to catch more fish increased/decreased by ##%_
 
 ## **Quality** 
-Chance to encounter rare or higher rarity fish.
+Quality - is a chance to catch fish with rarity of rare or higher. Значення впливає лише на шанси рідкостей, чим вище quantity тим більше шанс зловити рибу рідкості rare та вище. 
+
+Наприклад:
+If your **Quality** is `+50%`, the rarity chances will be adjusted as follows:
+| Rarity    | Base Chance | Adjusted Chance |
+|-----------|-------------|-----------------|
+| Common    | 70.0%       | 59.05%          |
+| Rare      | 15.0%       | 22.5%           |
+| Enchanted | 8.0%        | 12.0%           |
+| Mythic    | 3.0%        | 4.5%            |
+| Legendary | 1.0%        | 1.5%            |
+| Clear     | 0.3%        | 0.45%           |
 
 ## **Fish Bonus**
 The total number of bonus fish caught per `/fish` command.
