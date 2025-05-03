@@ -6,10 +6,11 @@
 ## **Quality** 
 Quality - is a chance to catch fish with rarity of rare or higher. It only affects the **rarity distribution** of caught fish. The higher your Quality value, the better your odds of catching more valuable and rare fish. In descriptons of items this stat described like: _Spawn of uncommon fish increased/decreased by ##%_
 
-The formula:
+### The formulas:
+**Non-common rariries:**
 - `baseChance * (quantity + 100)/100 = adjustedChance`
 
-For Common rarity ONLY: 
+**For Common rarity ONLY:**
 - `commonBaseChance - ((commonBaseChance + rareAdjustedChance + ... + clearAdjustedChance) - 100) = commonAdjustedChance`
 
 ### For Example:
