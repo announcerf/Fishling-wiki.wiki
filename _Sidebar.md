@@ -5,7 +5,7 @@
 * [[Basic Guide]]
 ## Mechanics
 * [[Fishing]]
-* [[Stats]
+* [[Stats]]
 * [[Shopkeepers]]
 * [[Locations]]
 ## Items
