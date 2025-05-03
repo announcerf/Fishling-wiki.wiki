@@ -4,7 +4,7 @@
 **Quantity** - is a chance to catch additional fish during a single cast. If the value is 100% then you guaranteed to receive 1 fish per cast, if 200% then 2 fishes etc. In descriptons of items this stat described like: _Chance to catch more fish increased/decreased by ##%_
 
 ## **Quality** 
-Quality - is a chance to catch fish with rarity of rare or higher. It only affects the **rarity distribution** of caught fish. The higher your Quality value, the better your odds of catching more valuable and rare fish.
+Quality - is a chance to catch fish with rarity of rare or higher. It only affects the **rarity distribution** of caught fish. The higher your Quality value, the better your odds of catching more valuable and rare fish. In descriptons of items this stat described like: _Spawn of uncommon fish increased/decreased by ##%_
 
 ### For Example:
 If your **Quality** is `+50%`, the rarity chances will be adjusted as follows:
@@ -13,7 +13,6 @@ The formula: `baseChance * (quantity + 100)/100 = adjustedChance`
 
 For Common rarity ONLY: 
 `commonBaseChance - ((commonBaseChance + rareAdjustedChance + ... + clearAdjustedChance) - 100) = commonAdjustedChance`
-
 
 | Rarity    | Base Chance | Adjusted Chance |
 |-----------|-------------|-----------------|
@@ -25,7 +24,7 @@ For Common rarity ONLY:
 | Clear     | 0.3%        | 0.45%           |
 
 ## **Fish Bonus**
-The total number of bonus fish caught per `/fish` command.
+Fish Bonus is the total number of bonus fish caught per `/fish` command.
 
 ## **Speed Bonus**
 Reduced waiting time between use of `/fish` command.
