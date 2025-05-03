@@ -9,11 +9,10 @@ Quality - is a chance to catch fish with rarity of rare or higher. It only affec
 ### For Example:
 If your **Quality** is `+50%`, the rarity chances will be adjusted as follows:
 
-The formula: 
+The formula: `baseChance * (quantity + 100)/100 = adjustedChance`
 
-NON COMMON RARITY: `baseChance * (quantity + 100)/100 = adjustedChance`
-
-COMMON RARITY ONLY: `commonBaseChance - ((commonBaseChance + rareAdjustedChance + ... + clearAdjustedChance) - 100) = commonAdjustedChance`
+For Common rarity ONLY: 
+`commonBaseChance - ((commonBaseChance + rareAdjustedChance + ... + clearAdjustedChance) - 100) = commonAdjustedChance`
 
 
 | Rarity    | Base Chance | Adjusted Chance |
