@@ -4,10 +4,15 @@
 **Quantity** - is a chance to catch additional fish during a single cast. If the value is 100% then you guaranteed to receive 1 fish per cast, if 200% then 2 fishes etc. In descriptons of items this stat described like: _Chance to catch more fish increased/decreased by ##%_
 
 ## **Quality** 
-Quality - is a chance to catch fish with rarity of rare or higher. Значення впливає лише на шанси рідкостей, чим вище quantity тим більше шанс зловити рибу рідкості rare та вище. 
+Quality - is a chance to catch fish with rarity of rare or higher. It only affects the **rarity distribution** of caught fish. The higher your Quality value, the better your odds of catching more valuable and rare fish.
 
-Наприклад:
+### For Example:
 If your **Quality** is `+50%`, the rarity chances will be adjusted as follows:
+
+The formula: 
+
+NON COMMON RARITY: `base-chance * (quantity + 100)/100 = adjusted-chance`
+COMMON RARITY ONLY: `common-base-chance - ((common-base-chance + rare-adjusted-chance + ... + clear-adjusted-chance) - 100) = common-adjusted-chance`
 | Rarity    | Base Chance | Adjusted Chance |
 |-----------|-------------|-----------------|
 | Common    | 70.0%       | 59.05%          |
