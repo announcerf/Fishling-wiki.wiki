@@ -14,22 +14,12 @@ Each fishing iteration can result in catching between 1 and 5 fish, with an usua
 A Quantity value of 100% guarantees at least one fish; 200% - two fish, and so on. Specific rods and charms can boost this stat, increasing the overall number of fish caught.
 
 ## **Fish Rarity**
+> _Main article — [[Rarity]]_
 
 The rarity of the caught fish determines their value. Rarity levels range from Common to Legendary, with Clear being the rarest tier. The **Quality** stat directly affects the chance to catch higher-rarity fish by shifting the distribution in their favor.
 
-Items that boost Quality improve the odds of catching rare and valuable fish. Certain baits also increase the likelihood of specific rarities. Detailed rarity formulas can be found on the [Stats](https://github.com/announcerf/Fishling-wiki/wiki/Stats) page.
+Items that boost Quality improve the odds of catching rare and valuable fish. Certain baits also increase the probability of catching uncommon fish. Detailed rarity formulas can be found on the [Stats](https://github.com/announcerf/Fishling-wiki/wiki/Stats) page.
 
-## **Equipment Impact**
+## **Equipment Influence**
 
-The fishing outcome is heavily influenced by the equipment the player has equipped. Rods provide base bonuses to key stats, baits offer unique modifiers or targeted rarity boosts, and charms grant passive effects such as cooldown reduction or extra fish.
-
-Strategically combining different gear types allows players to maximize their results. For more details, refer to:
-- [Fishing Rods](https://github.com/announcerf/Fishling-wiki/wiki/Fishing-Rods)
-- [Baits](https://github.com/announcerf/Fishling-wiki/wiki/Baits)
-- [Charms](https://github.com/announcerf/Fishling-wiki/wiki/Charms)
-
-## **Cooldown and Speed Bonus**
-
-Each fishing attempt requires a cooldown period of 30 minutes. This duration can be reduced with the **Speed Bonus** stat or certain equipment that speeds up fishing.
-
-For example, a 50% Speed Bonus will reduce the cooldown to 15 minutes. This allows players to fish more frequently and gather resources faster.
+The fishing outcome is heavily influenced by the equipment the player has equipped. [Rods](https://github.com/announcerf/Fishling-wiki/wiki/Charms) provide base bonuses to speed stat, [baits](https://github.com/announcerf/Fishling-wiki/wiki/Baits) are consumables that offer unique modifiers about fish amount or rarity and [charms](https://github.com/announcerf/Fishling-wiki/wiki/Charms) grant passive effects such as cooldown reduction or extra fish.
