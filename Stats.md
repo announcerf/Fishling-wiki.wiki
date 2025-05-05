@@ -33,7 +33,7 @@ Speed Bonus - is a precentage of reduced waiting time of `/fish` command iterati
 
 ### For Example:
 If your **Speed Bonus** is `+50%`, the waiting time will be adjusted as follows:
-`baseTime - (baseTime * (bonus / 100)) = adjustedTime`
+`baseTime * (1 - (bonus / 100)) = adjustedTime`
 
 | Base Time | Adjusted Time |
 |-------------|-----------------|
