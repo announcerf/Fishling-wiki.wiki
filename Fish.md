@@ -1,8 +1,8 @@
 Common Rare Enchanted Mythic Legendary Clear
 
-| Name | Rarity | Location   | Price | Notes |
+| Name | Rarity | Location   | Price | Notes |<!-- Common \ 25-35 -->
 | -    |      - |     -      |     - |     - | 
-| Carrasius | Common | Any   | 25 |  | <!-- Common \ 25-35 -->
+| Carrasius | Common | Any   | 25 |  | 
 | Carp | Common | Any        | 20 | |
 | Perch | Common | Any       | 35 |  |
 | Trout | Common |           | 30 |  |
@@ -22,44 +22,46 @@ Common Rare Enchanted Mythic Legendary Clear
 | Gudgeon | Common |         | 35 |  |
 
 
-| Name | Rarity | Location   | Price | Notes |
+| Name | Rarity | Location   | Price | Notes | <!-- Rare\ 50-70 -->
 | -    |      - |     -      |     - |     - | 
-| Catfish | Rare |           | 55 |  | <!-- Rare\ 40-60 -->
-| Salmon | Rare |            | 45 |  |
-| Pike | Rare |              | 50 |  |
-| Halibut | Rare |           | 50 |  |
-| Sturgeon | Rare |          | 60 |  |
-| Goby | Rare |              | 40 |  |
-| Koi | Rare |               | 45 |  |
-| Eel | Rare |               | 60 |  |
-| Nemo | Rare |              | 40 |  |
+| Nemo | Rare |              | 50    |  |
+| Goby | Rare |              | 50    |  |
+| Koi | Rare |               | 55    |  |
+| Salmon | Rare |            | 55    |  |
+| Pike | Rare |              | 60    |  |
+| Halibut | Rare |           | 60    |  |
+| Catfish | Rare |           | 65    |  | 
+| Sturgeon | Rare |          | 70    |  |
+| Eel | Rare |               | 70    |  |
 
 
-| Name | Rarity | Location   | Price | Notes |
+
+| Name | Rarity | Location     | Price  | Notes |<!-- Encha \ 125-200 -->
+| -    |      - |     -        |     -  |     - | 
+| Cavefish | Enchanted |       | 125    |  |
+| Blue Marlin| Enchanted |     | 140    |  |
+| Angelfish | Enchanted |      | 150    |  |
+| Mrigal Carp | Enchanted |    | 160    |  |
+| Octopus | Enchanted |        | 175    |  | 
+| Black Sturgeon |Enchanted |  | 200    |  |
+
+
+
+| Name | Rarity | Location   | Price | Notes | <!-- Mythic \ 210-350 -->
 | -    |      - |     -      |     - |     - | 
-| Octopus | Enchanted |      | 90 |  | <!-- Encha \ 75-100 -->
-| Angelfish | Enchanted |    | 80 |  |
-| Mrigal Carp | Enchanted |  | 85 |  |
-|Black Sturgeon|Enchanted |  | 100 |  |
-| Cavefish | Enchanted |     | 75 |  |
-| Blue Marlin| Enchanted |   | 80 |  |
+| Prismfish | Mythic |       | 220 |  | 
+| Pygmy Moonfish | Mythic |  | 250 |  |
+| Sea Raven | Mythic |       | 335 |  |
 
 
-| Name | Rarity | Location   | Price | Notes |
+| Name | Rarity | Location   | Price | Notes | <!-- Legendary \ 550-700 -->
 | -    |      - |     -      |     - |     - | 
-| Prismfish | Mythic |       | 120 |  | <!-- Mythic \ 110-140 -->
-| Pygmy Moonfish | Mythic |  | 110 |  |
-| Sea Raven | Mythic |       | 135 |  |
+| Angler | Legendary |       | 565 |  | 
+| Zebra Pleco | Legendary |  | 670 |  |
+| Scarlet Red Armoured Pearl Carp| Legendary | | 700 |  |
 
 
-| Name | Rarity | Location   | Price | Notes |
+| Name | Rarity | Location   | Price | Notes | <!-- Clear \ 850-1400 -->
 | -    |      - |     -      |     - |     - | 
-| Angler | Legendary |       | 165 |  | <!-- Legendary \ 150-200 -->
-| Zebra Pleco | Legendary |  | 170 |  |
-| Scarlet Red Armoured Pearl Carp| Legendary | | 190 |  |
-
-
-| Name | Rarity | Location   | Price | Notes |
-| -    |      - |     -      |     - |     - | 
-| Pink Axolotl | Clear |     | 255 |  | <!-- Clear \ 250-400 -->
-| Clear Carassius | Clear |  | 300 |  |
+| Pink Axolotl | Clear |     | 1055 |  | 
+| Clear Carassius | Clear |  | 1300 |  |
