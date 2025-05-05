@@ -22,4 +22,4 @@ Items that boost Quality improve the odds of catching rare and valuable fish. Ce
 
 ## **Equipment Influence**
 
-The fishing outcome is heavily influenced by the equipment the player has equipped. [Rods](https://github.com/announcerf/Fishling-wiki/wiki/Charms) provide base bonuses to speed stat, [baits](https://github.com/announcerf/Fishling-wiki/wiki/Baits) are consumables that offer unique modifiers about fish amount or rarity and [charms](https://github.com/announcerf/Fishling-wiki/wiki/Charms) grant passive effects such as cooldown reduction or extra fish.
+The fishing outcome is heavily influenced by the equipment the player has equipped. [Rods](https://github.com/announcerf/Fishling-wiki/wiki/Fishing-Rods) provide base bonuses to speed stat, [baits](https://github.com/announcerf/Fishling-wiki/wiki/Baits) are consumables that offer unique modifiers about fish amount or rarity and [charms](https://github.com/announcerf/Fishling-wiki/wiki/Charms) grant passive effects such as cooldown reduction or extra fish.
