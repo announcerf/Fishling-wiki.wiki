@@ -47,12 +47,12 @@ Common Rare Enchanted Mythic Legendary Clear
 | Black Sturgeon |Enchanted |  | 200    |  |
 
 
-<!-- Mythic \ 210-350 -->
+<!-- Mythic \ 300-450 -->
 | Name | Rarity | Location   | Price | Notes | 
 | -    |      - |     -      |     - |     - | 
-| Prismfish | Mythic |       | 220 |  | 
-| Pygmy Moonfish | Mythic |  | 250 |  |
-| Sea Raven | Mythic |       | 335 |  |
+| Prismfish | Mythic |       | 325 |  | 
+| Pygmy Moonfish | Mythic |  | 375 |  |
+| Sea Raven | Mythic |       | 415 |  |
 
 <!-- Legendary \ 550-700 -->
 | Name | Rarity | Location   | Price | Notes | 
