@@ -1,6 +1,7 @@
 Common Rare Enchanted Mythic Legendary Clear
 
-| Name | Rarity | Location   | Price | Notes |<!-- Common \ 25-35 -->
+<!-- Common \ 25-35 -->
+| Name | Rarity | Location   | Price | Notes |
 | -    |      - |     -      |     - |     - | 
 | Carrasius | Common | Any   | 25 |  | 
 | Carp | Common | Any        | 20 | |
@@ -21,8 +22,8 @@ Common Rare Enchanted Mythic Legendary Clear
 | Minnow | Common |          | 30 |  |
 | Gudgeon | Common |         | 35 |  |
 
-
-| Name | Rarity | Location   | Price | Notes | <!-- Rare\ 50-70 -->
+<!-- Rare\ 50-70 -->
+| Name | Rarity | Location   | Price | Notes | 
 | -    |      - |     -      |     - |     - | 
 | Nemo | Rare |              | 50    |  |
 | Goby | Rare |              | 50    |  |
@@ -35,8 +36,8 @@ Common Rare Enchanted Mythic Legendary Clear
 | Eel | Rare |               | 70    |  |
 
 
-
-| Name | Rarity | Location     | Price  | Notes |<!-- Encha \ 125-200 -->
+<!-- Encha \ 125-200 -->
+| Name | Rarity | Location     | Price  | Notes |
 | -    |      - |     -        |     -  |     - | 
 | Cavefish | Enchanted |       | 125    |  |
 | Blue Marlin| Enchanted |     | 140    |  |
@@ -46,22 +47,22 @@ Common Rare Enchanted Mythic Legendary Clear
 | Black Sturgeon |Enchanted |  | 200    |  |
 
 
-
-| Name | Rarity | Location   | Price | Notes | <!-- Mythic \ 210-350 -->
+<!-- Mythic \ 210-350 -->
+| Name | Rarity | Location   | Price | Notes | 
 | -    |      - |     -      |     - |     - | 
 | Prismfish | Mythic |       | 220 |  | 
 | Pygmy Moonfish | Mythic |  | 250 |  |
 | Sea Raven | Mythic |       | 335 |  |
 
-
-| Name | Rarity | Location   | Price | Notes | <!-- Legendary \ 550-700 -->
+<!-- Legendary \ 550-700 -->
+| Name | Rarity | Location   | Price | Notes | 
 | -    |      - |     -      |     - |     - | 
 | Angler | Legendary |       | 565 |  | 
 | Zebra Pleco | Legendary |  | 670 |  |
 | Scarlet Red Armoured Pearl Carp| Legendary | | 700 |  |
 
-
-| Name | Rarity | Location   | Price | Notes | <!-- Clear \ 850-1400 -->
+<!-- Clear \ 850-1400 -->
+| Name | Rarity | Location   | Price | Notes | 
 | -    |      - |     -      |     - |     - | 
 | Pink Axolotl | Clear |     | 1055 |  | 
 | Clear Carassius | Clear |  | 1300 |  |
