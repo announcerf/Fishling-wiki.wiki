@@ -4,8 +4,8 @@ Fishing Rods are essential items that determine the efficiency of your fishing t
 
 | Icon | Name | Effect | Price |
 |------|------|--------|-------|
-|  | **Wooden Rod** | No effects, it’s your starting fishing rod. | ? |
-|  | **Fiberglass Fishing Rod** | Fishing time decreased by 5%. | ? |
-|  | **Composite Fishing Rod** | Fishing time decreased by 10%. | ? |
-|  | **Black Graphite Fishing Rod** | Fishing time decreased by 15%. | ? |
-|  | **Light Fishing Rod** | Fishing time decreased by 20%. | ? |
+|  | **Wooden Rod** | No effects, it’s your starting fishing rod. | - |
+|  | **Fiberglass Fishing Rod** | Fishing time decreased by 5%. | 4500 |
+|  | **Composite Fishing Rod** | Fishing time decreased by 10%. | 12500 |
+|  | **Black Graphite Fishing Rod** | Fishing time decreased by 15%. | 21500 |
+|  | **Light Fishing Rod** | Fishing time decreased by 20%. | 35500 |
