@@ -1,5 +1,6 @@
 **Charms** - special items that give permanent buff to different stats when equiped. Charms can be bought from Shopkeeper for different price. Just like Fishing Rod and Bait, only one Charm can be equipped at the time.
 
+### List of Charms: 
 | Icon | Name | Effect | Price |
 |------|------|--------|-------|
 |      | Hook-o'Luck | Spawn of uncommon fish increased by 15% | ?
