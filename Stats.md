@@ -8,7 +8,7 @@
 
 ### The formulas:
 **Non-common rariries:**
-- `baseChance * (quantity + 100)/100 = adjustedChance`
+- `baseChance * (quality + 100)/100 = adjustedChance`
 
 **For Common rarity ONLY:**
 - `commonBaseChance - ((commonBaseChance + rareAdjustedChance + ... + clearAdjustedChance) - 100) = commonAdjustedChance`
