@@ -2,7 +2,7 @@
 
 Baits have different durations and effects, but all of them are focused solely on improving the quantity and quality of the fish you catch. Only one bait can be equipped at a time. Different baits can be purchased in the `/shop`.
 
-**List of baits:**
+### **List of baits:**
 
 | Icon | Name | Duration | Effect | Price |
 |------|------|----------|--------|-------|
