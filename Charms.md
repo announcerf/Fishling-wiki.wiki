@@ -3,7 +3,7 @@
 ### List of Charms: 
 | Icon | Name | Effect | Price |
 |------|------|--------|-------|
-|      | Hook-o'Luck | Spawn of uncommon fish increased by 15% | ?
-|      | Carassius Pendant | Chance to catch more fish increased by 15% | ?
-|      | Sea-blue Coloured Bracelet | Fishing time decreased by 10% | ?
-|      | Clear Stone | Fishing time decreased by 5%, chance to catch more fish increased by 10% and spawn of uncommon fish increased by 10% | ?
+|      | Carassius Pendant | Chance to catch more fish increased by 15% | 12500
+|      | Hook-o'Luck | Spawn of uncommon fish increased by 15% | 15000
+|      | Sea-blue Coloured Bracelet | Fishing time decreased by 10% | 25500
+|      | Clear Stone | Fishing time decreased by 5%, chance to catch more fish increased by 15% and spawn of uncommon fish increased by 10% | 30000
