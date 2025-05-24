@@ -11,7 +11,7 @@
 - `baseChance * (quality + 100)/100 = adjustedChance`
 
 **For Common rarity ONLY:**
-- `commonBaseChance - ((commonBaseChance + rareAdjustedChance + ... + clearAdjustedChance) - 100) = commonAdjustedChance`
+- `(rareAdjustedChance + ... + clearAdjustedChance) - 100 = commonAdjustedChance`
 
 ### For Example:
 If your **Quality** is `+50%`, the rarity chances will be adjusted as follows:
